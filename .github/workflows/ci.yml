@@ -1,0 +1,22 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Versões
+        run: |
+          rustc --version
+          cargo --version
+      - name: Testes
+        run: cargo test
+      - name: Release, demo e gráfico byte a byte
+        run: |
+          cargo build --release
+          chmod +x bin/ara552
+          ./bin/ara552 --version
+          ./bin/ara552 demo
+          ./bin/ara552 analisar exemplo/padaria.json > /dev/null
+          ./bin/ara552 grafico /tmp/grafico-552.svg
+          diff assets/grafico.svg /tmp/grafico-552.svg
