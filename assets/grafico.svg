@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="328" viewBox="0 0 760 328">
+<rect width="100%" height="100%" fill="#fdf6ec"/>
+<text x="24" y="34" font-family="Georgia,serif" font-size="20" fill="#6b3a2a">Produção do dia: vendido (marrom) e sobra (rosa)</text>
+<text x="24" y="70" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">Pão francês</text>
+<rect x="270" y="54" width="310.5" height="20" fill="#a05a2c"/>
+<rect x="580.5" y="54" width="29.5" height="20" fill="#e8a2b4"/>
+<text x="618.0" y="70" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">548 vendidos · 52 sobra</text>
+<text x="24" y="106" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">Pão de queijo</text>
+<rect x="270" y="90" width="164.9" height="20" fill="#a05a2c"/>
+<rect x="434.9" y="90" width="5.1" height="20" fill="#e8a2b4"/>
+<text x="448.0" y="106" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">291 vendidos · 9 sobra</text>
+<text x="24" y="142" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">Brigadeiro</text>
+<rect x="270" y="126" width="129.2" height="20" fill="#a05a2c"/>
+<rect x="399.2" y="126" width="6.8" height="20" fill="#e8a2b4"/>
+<text x="414.0" y="142" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">228 vendidos · 12 sobra</text>
+<text x="24" y="178" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">Bolo de cenoura (fatia)</text>
+<rect x="270" y="162" width="41.4" height="20" fill="#a05a2c"/>
+<rect x="311.4" y="162" width="4.0" height="20" fill="#e8a2b4"/>
+<text x="323.3" y="178" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">73 vendidos · 7 sobra</text>
+<text x="24" y="214" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">Sonho de creme</text>
+<rect x="270" y="198" width="35.7" height="20" fill="#a05a2c"/>
+<rect x="305.7" y="198" width="15.3" height="20" fill="#e8a2b4"/>
+<text x="329.0" y="214" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">63 vendidos · 27 sobra</text>
+<text x="24" y="250" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">Croissant</text>
+<rect x="270" y="234" width="23.2" height="20" fill="#a05a2c"/>
+<rect x="293.2" y="234" width="10.8" height="20" fill="#e8a2b4"/>
+<text x="312.0" y="250" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">41 vendidos · 19 sobra</text>
+<text x="24" y="286" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">Torta de limão (fatia)</text>
+<rect x="270" y="270" width="17.0" height="20" fill="#a05a2c"/>
+<rect x="287.0" y="270" width="10.2" height="20" fill="#e8a2b4"/>
+<text x="305.2" y="286" font-family="Georgia,serif" font-size="14" fill="#6b3a2a">30 vendidos · 18 sobra</text>
+</svg>
